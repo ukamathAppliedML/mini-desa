@@ -124,7 +124,7 @@ This provides a reasonable policy initialization for subsequent RL optimization.
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/mini-desa.git
+git clone https://github.com/ukamathAppliedML/mini-desa.git
 cd mini-desa
 pip install -e .
 ```
