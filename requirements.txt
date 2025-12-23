@@ -1,0 +1,5 @@
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+rank_bm25>=0.2.2
+tqdm>=4.65.0
